@@ -1,25 +1,55 @@
-const text = "💖 Happy Birthday Madam Jii! 💖\n\nMay Allah always keep you smiling, protect you from every sadness, bless you with endless happiness, success, peace and lots of beautiful moments. Ameen. 🤲🌸";
+const btn = document.getElementById("surpriseBtn");
+const message = document.getElementById("message");
 
-document.getElementById("surpriseBtn").addEventListener("click", function () {
+btn.addEventListener("click", () => {
+    message.innerHTML = `
+    <h2>💖 Happy Birthday Madam Jii 💖</h2>
+    <p>
+    Wishing you endless happiness, success, good health,
+    and countless beautiful smiles. 🤍✨<br><br>
+    May Allah always protect you and bless every step of your life. 🤲🌸
+    </p>
+    `;
+});
+const canvas = document.getElementById("confetti");
+const ctx = canvas.getContext("2d");
 
-    let i = 0;
-    const message = document.getElementById("message");
-    message.innerHTML = "";
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
 
-    const typing = setInterval(() => {
+btn.addEventListener("click", () => {
 
-        if (i < text.length) {
+    for(let i=0;i<150;i++){
 
-            message.innerHTML += text.charAt(i);
+        ctx.fillStyle=`hsl(${Math.random()*360},100%,50%)`;
 
-            i++;
+        ctx.beginPath();
 
-        } else {
+        ctx.arc(
+            Math.random()*canvas.width,
+            Math.random()*canvas.height,
+            3,
+            0,
+            Math.PI*2
+        );
 
-            clearInterval(typing);
+        ctx.fill();
+    }
 
-        }
+});
+const glow = document.querySelector(".cursor-glow");
 
-    }, 40);
+document.addEventListener("mousemove", (e) => {
+    glow.style.left = e.clientX + "px";
+    glow.style.top = e.clientY + "px";
+});
+const gift = document.getElementById("gift");
 
+gift.addEventListener("click", () => {
+    gift.innerHTML = "💝";
+    gift.style.transform = "scale(1.3)";
+    setTimeout(() => {
+        gift.innerHTML = "✨ Surprise! ✨";
+        gift.style.fontSize = "40px";
+    }, 600);
 });
