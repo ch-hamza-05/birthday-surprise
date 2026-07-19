@@ -3,42 +3,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Happy Birthday Madam Jii ❤️</title>
+    <title>Happy Birthday ❤️</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
- <div class="stars"></div>
-<div class="hearts">
-  <span>❤️</span>
-  <span>🤍</span>
-  <span>💖</span>
-  <span>💕</span>
-  <span>💗</span>
+<div id="loader">
+    <h1>🎂 Happy Birthday Madam Ji ❤️</h1>
+    <p>Preparing your surprise...</p>
 </div>
-<div class="overlay">
+    <div class="container">
 
-    <h1>🎂 Happy Birthday Madam Jii ❤️</h1>
+        <h1>🎂 Happy Birthday 🎂</h1>
 
-    <p class="subtitle">
-        A Special Surprise Made With Lots Of Love 🤍
+        <h2>Dear Madam Ji ❤️</h2>
+
+        <img src="photo.jpg" class="photo" alt="Madam Ji">
+
+        <p class="message">
+    Wishing you endless happiness, smiles and beautiful memories.
+    May Allah bless you with health, success and lots of love.
+    Happy Birthday! 🎉❤️
+
+</p>
+<div class="wish-box">
+    <h3>💖 A Small Surprise For Madam Ji 💖</h3>
+
+    <p>
+        Every smile of yours makes the world a little brighter.
+        Today is your special day, and I made this little surprise
+        especially for you. I hope it brings a smile to your face. 🌹
     </p>
-
-    <img src="photo.jpg" class="photo" alt="Photo">
-
-    <button id="surpriseBtn">
-        🎁 Open Your Surprise
-    </button>
-
-    <div id="message"></div>
-    <div class="cake">
-    🎂
-</div>s
-<div class="gift" id="gift">🎁</div>
 </div>
 
-<script src="script.js"></script>
+<button id="surpriseBtn">Open Surprise 🎁</button>
+
+</div>
+
+
+
+<div id="surprisePage" class="hidden">
+
+    <h1>🎉 Happy Birthday Madam Ji 🎉</h1>
+
+    <p id="typing"></p>
+    <p id="quotes"></p>
+<div class="gift-box" id="giftBox">
+    🎁
+</div>
+
+<p id="giftText">
+    Click the Gift to Open Your Surprise ❤️
+</p>
+<div class="cake">
+    🎂
+</div>
+<div class="letter-box">
+
+    <div id="letterBtn" class="letter-btn">
+        ✉️
+    </div>
+
+    <div id="letter" class="letter hidden">
+
+        <h2>💖 Dear Madam Ji 💖</h2>
+
+        <p>
+            Happy Birthday! 🎂❤️<br><br>
+
+            May Allah always bless you with happiness,
+            success, peace and good health.
+
+            Thank you for being such a wonderful person.
+            Keep smiling because your smile makes
+            everything beautiful.
+
+            Wishing you a lifetime full of joy,
+            achievements and unforgettable memories.
+
+            🌹 Happy Birthday Once Again! 🌹
+        </p>
+
+    </div>
+
+</div>
+    <button id="backBtn">⬅ Back</button>
+    <button id="galleryBtn">📷 Our Memories</button>
+<p class="footer-text">
+    Made with ❤️ by Hamza
+</p>
+</div>
+
+<div id="hearts"></div>
 <canvas id="confetti"></canvas>
-<div class="cursor-glow"></div>
+<div id="balloons"></div>
+<div id="stars"></div>
+<div id="roses"></div>
+<div id="countdown" class="hidden">
+    <span id="countNumber">3</span>
+</div>
+<div id="gallery" class="hidden">
+
+    <span id="closeGallery">✖</span>
+
+    <img id="galleryImage" src="photo1.jpg">
+
+    <div class="gallery-buttons">
+        <button id="prevBtn">⬅</button>
+        <button id="nextBtn">➡</button>
+    </div>
+
+</div>
+<script src="script.js"></script>
 </body>
 </html>
